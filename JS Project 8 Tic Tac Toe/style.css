@@ -1,23 +1,27 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     background-color: #548687;
     text-align: center;
+    overflow-x: hidden;
 }
 
 .container {
     height: 70vh;
+    min-height: 350px;
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 0 10px;
 }
 
 .game {
-    /* height: 60vmin; */
     width: 60vmin;
+    max-width: 95vw;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -35,43 +39,70 @@ body {
     font-weight: 150;
     color: #b0413e;
     background-color: #ffffc7;
-
 }
-.re-btn{
-  height: 3.75rem;
-  width:10rem;
-    border-radius: 1rem; ;
+
+.re-btn {
+    height: 3.75rem;
+    width: 10rem;
+    border-radius: 1rem;
     border: none;
-    color:#fff;
+    color: #fff;
     background-color: #191913;
     font-size: 1.15rem;
     font-weight: 100;
 }
-.msg-container{
+
+.msg-container {
     height: 100vmin;
+    min-height: 350px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    padding: 0 10px;
 }
 
-.msg{
+.msg {
     font-size: 5vmin;
-    color:  #ffffc7
+    color: #ffffc7;
+    text-align: center;
 }
-.hide{
+
+.hide {
     display: none;
 }
-.new-btn{
+
+.new-btn {
     height: 3.75rem;
-    width:10rem;
-      border-radius: 1rem; ;
-      border: none;
-      color:#fff;
-      background-color: #191913;
-      font-size: 1.15rem;
-      font-weight: 100;
+    width: 10rem;
+    border-radius: 1rem;
+    border: none;
+    color: #fff;
+    background-color: #191913;
+    font-size: 1.15rem;
+    font-weight: 100;
 }
-.btn-con{
+
+.btn-con {
     padding-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* SAFE MOBILE PATCHES */
+
+@media (max-width: 480px) {
+
+    .container {
+        height: auto;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .msg-container {
+        height: auto;
+    }
+
 }
